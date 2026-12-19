@@ -34,7 +34,7 @@ SUB_NAME = os.environ.get('SUB_NAME', 'streamlit')
 MY_DOMAIN = os.environ.get('MY_DOMAIN', '')
 
 ARGO_DOMAIN = os.environ.get('ARGO_DOMAIN', 'str.drst.nyc.mn')
-ARGO_AUTH = os.environ.get('ARGO_AUTH', 'eyJhIjoiZWZmZTJiMDAzYjliMjA4NTY3YmRhZGFhN2RkZWJjYTMiLCJ0IjoiZjcxOWRmYTItY2FjNy00ZDZiLWFmNGMtNTAwYjg5NGIyZjBiIiwicyI6Ik56WmtOV1ExTVRjdFlqZGlNQzAwWldReExXSTVOMll0WlRaa09ERXpNbVk1WkRCaiJ9')
+ARGO_AUTH = os.environ.get('ARGO_AUTH', 'eyJhIjoiZWZmZTJiMDAzYjliMjA4NTY3YmRhZGFhN2RkZWJjYTMiLCJ0IjoiMGZiZjBlZTQtZjdiOS00ODY0LWE4YmQtMWEyNDVkMGU1M2VkIiwicyI6IlptWmpZMlF5WmpFdE1HUmhZUzAwWWpBNExXSTNZekl0TldVelpUaGpaRGsxTjJNNSJ9')
 
 # set page
 def main_page():
